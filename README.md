@@ -23,17 +23,4 @@
 
 <br>
 
-### Projects
-
-**[linux-autoclicker](https://github.com/lolspieler/linux-autoclicker)**
-Lightweight autoclicker for Linux
-
-**[proxyswitch](https://github.com/lolspieler/proxyswitch)**
-Proxy switcher for Linux and Windows.
-
-**[minecraft-namefinder](https://github.com/lolspieler/minecraft-namefinder)**
-Finds available Minecraft usernames.
-
-<br>
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lolspieler&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" height="150" alt="Top languages" />
