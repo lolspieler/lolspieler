@@ -14,6 +14,8 @@
   <img src="https://skillicons.dev/icons?i=docker" height="36" alt="Docker" />
 </p>
 
+And more
+
 ### Learning
 
 <p>
@@ -21,6 +23,3 @@
   <img src="https://skillicons.dev/icons?i=java" height="36" alt="Java" />
 </p>
 
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lolspieler&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" height="150" alt="Top languages" />
