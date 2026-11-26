@@ -19,7 +19,6 @@ And more
 ### Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c" height="36" alt="C" />&nbsp;
   <img src="https://skillicons.dev/icons?i=java" height="36" alt="Java" />
 </p>
 
